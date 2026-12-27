@@ -1,43 +1,44 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=BB9AF7&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Heazts;Passionate+about+tech+%26+gaming;Always+learning+something+new" alt=" " />
+<img src="assets/ronco.gif" width="270" alt="Ronco, a black pixel art cat swinging a chainsaw" />
 
 <br/>
 
-![](https://komarev.com/ghpvc/?username=Heazts&color=6366F1&style=for-the-badge&label=Profile+Views)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-escuro.svg" />
+  <img src="assets/titulo-claro.svg" width="480" alt="Hey, I'm Heazts. Passionate about tech and gaming. Always learning something new." />
+</picture>
 
-<br/>
+<br/><br/>
 
-<img src="https://c.tenor.com/5Gp3w7vw5WkAAAAd/tenor.gif" width="260" alt=" " />
-
-</div>
-
+<img src="https://komarev.com/ghpvc/?username=Heazts&color=000000&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Heazts?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&labelColor=555555&color=000000" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Heazts?style=for-the-badge&logo=github&logoColor=white&label=TOTAL%20STARS&labelColor=555555&color=000000" alt="Total stars" />
 
 ## About me
 
-- Curious about technology and development
-- Always learning something new
+Curious about technology and development<br/>
+Always learning something new
 
+## Languages
+
+<img src="https://img.shields.io/badge/-GML-71B417?style=for-the-badge&logo=gamemaker&logoColor=71B417&labelColor=000000" alt="GML (GameMaker Language)" />
+<img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=000000" alt="TypeScript" />
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=000000" alt="JavaScript" />
+<br/>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=000000" alt="Python" />
+<img src="https://img.shields.io/badge/-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=000000" alt="HTML" />
+<img src="https://img.shields.io/badge/-CSS-663399?style=for-the-badge&logo=css&logoColor=663399&labelColor=000000" alt="CSS" />
 
 ## Stats
 
-<div align="center">
-
-[![](https://github-profile-trophy.vercel.app/?username=Heazts&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-<br/>
-
-
-![ ](https://github-readme-activity-graph.vercel.app/graph?username=Heazts&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
-
-
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Heazts&bg_color=00000000&color=ffffff&title_color=ffffff&line=ffffff&point=9a9aa4&area=true&area_color=ffffff&hide_border=true&custom_title=Contributions" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Heazts&bg_color=00000000&color=0e0e12&title_color=0e0e12&line=0e0e12&point=7c7c88&area=true&area_color=0e0e12&hide_border=true&custom_title=Contributions" alt="Contribution graph" />
+</picture>
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-linkedin)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Heazts)
+<a href="https://github.com/Heazts"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
