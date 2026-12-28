@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ronco.gif" width="270" alt="Ronco, a black pixel art cat swinging a chainsaw" />
+<img src="assets/ronco.gif" width="396" alt="Ronco, a black pixel art cat, starting up a chainsaw and slashing the air" />
 
 <br/>
 
@@ -22,7 +22,7 @@ Always learning something new
 
 ## Language
 
-<img src="https://img.shields.io/badge/GAMEMAKER-GML-555555?style=for-the-badge&logo=gamemaker&logoColor=white&labelColor=000000" alt="GML (GameMaker Language)" />
+<img src="https://img.shields.io/badge/GML-000000?style=for-the-badge&logo=gamemaker&logoColor=white" alt="GML (GameMaker Language)" />
 
 ## Stats
 
