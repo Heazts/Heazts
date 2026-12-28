@@ -20,15 +20,9 @@
 Curious about technology and development<br/>
 Always learning something new
 
-## Languages
+## Language
 
-<img src="https://img.shields.io/badge/-GML-71B417?style=for-the-badge&logo=gamemaker&logoColor=71B417&labelColor=000000" alt="GML (GameMaker Language)" />
-<img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=000000" alt="TypeScript" />
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=000000" alt="JavaScript" />
-<br/>
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=000000" alt="Python" />
-<img src="https://img.shields.io/badge/-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=000000" alt="HTML" />
-<img src="https://img.shields.io/badge/-CSS-663399?style=for-the-badge&logo=css&logoColor=663399&labelColor=000000" alt="CSS" />
+<img src="https://img.shields.io/badge/GAMEMAKER-GML-555555?style=for-the-badge&logo=gamemaker&logoColor=white&labelColor=000000" alt="GML (GameMaker Language)" />
 
 ## Stats
 
